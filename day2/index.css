@@ -1,0 +1,33 @@
+.container {
+  display: grid;
+  grid-template-columns: 100px auto auto 160px;
+  background-color: dodgerblue;
+  padding: 10px;
+}
+.container > div {
+  background-color: #f1f1f1;
+  border: 1px solid black;
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+}
+
+/* This is a comment for CSS */
+
+.container2{
+    border: 6px solid red;
+    padding: 8px;
+    font-size: 30px;
+    text-align:center;
+}
+
+.container-cats{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    padding: 10px;
+}
+
+.container-cats > div{
+    padding: 10px;
+    font-size: 30px;
+}

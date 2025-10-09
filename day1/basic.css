@@ -1,0 +1,28 @@
+table, th, td{
+                border: 1px solid black;
+                border-collapse: collapse;
+                font-size: 40px 12px;
+            }
+
+        th{
+            color: blue;
+        }
+
+        h2{
+            color: teal;
+            font-size: 30px;
+        }
+
+        .para{
+            color: purple;
+        }
+
+        .myPara{
+            font-size: 20px;
+        }
+
+        #setHead6{
+            color: pink;
+            font-size: 48px;
+        }
+
