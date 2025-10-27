@@ -1,0 +1,32 @@
+[
+    {
+        "name": "hidayah",
+        "age": 14,
+        "isStudent": false,
+        "hobbies": [
+            "Badminton",
+            "Gaming",
+            "Coding"
+        ]
+    },
+    {
+        "name": "tirah",
+        "age": 14,
+        "isStudent": false,
+        "hobbies": [
+            "Badminton",
+            "Gaming",
+            "Coding"
+        ]
+    },
+    {
+        "name": "sally",
+        "age": 14,
+        "isStudent": false,
+        "hobbies": [
+            "Badminton",
+            "Gaming",
+            "Coding"
+        ]
+    }
+]
