@@ -62,7 +62,7 @@ function addTask(event){
    return (
      <div className="task-manager">
       <Navbar/>
-       <h2>Tasks Manager App</h2>
+       <h2>Task Manager App</h2>
        <form onSubmit={addTask}>
         
         <div>
@@ -80,7 +80,7 @@ function addTask(event){
                 onChange={handleCategoryChange}
                 required
               >
-                <option value="" disabled>-- Select Category --</option>
+                <option value="" disabled>-- Category --</option>
                 <option value="Active">Active</option>
                 <option value="Completed">Completed</option>
               </select>
@@ -91,13 +91,15 @@ function addTask(event){
               type="submit">
               Add
           </button>
-
+        </div>
+          <div className="filter-section">
               <label>Filter By:
                <select
                  id="filter-dropdown"
                  value={filter}
                  onChange={handleFilterChange}
                >
+            
                   
                  <option value="All">All</option>
                  <option value="Active">Active</option>
